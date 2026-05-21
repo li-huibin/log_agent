@@ -1,0 +1,17 @@
+[
+  {
+    "serviceName": "user-service",
+    "filePath": "/var/log/user-service/app.log",
+    "enabled": true
+  },
+  {
+    "serviceName": "order-service",
+    "filePath": "/var/log/order-service/application.log",
+    "enabled": true
+  },
+  {
+    "serviceName": "payment-service",
+    "filePath": "/var/log/payment-service/pay.log",
+    "enabled": false
+  }
+]
